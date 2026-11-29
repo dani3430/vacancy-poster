@@ -1,12 +1,5 @@
 {
  "hashes": [
-  "77880d46c6c7b0d600821dbf42495ee8db5aa5bc",
-  "e742826fec345023c92c9b5f5bed67decc0cd004",
-  "1c6a068a0c9c4c5d6b2efbf054795829f8041234",
-  "eab404baea25efacf67538105b9e24df9968103f",
-  "9c9a57c0f83c4ec9111a2c3323a18fca576b8121",
-  "aa4761de7a64fd5e7a787d3cf13ba653a9a089e7",
-  "5c1b81ce24f1d3a2b4435bc327db3222a5295d66",
   "cc0bdf3669e9cb8049ee46e984e1f5a30056eb21",
   "87357a8a71ddc4fe93d1b45be97e6a1a8b1fcce3",
   "bfde5a7053af6891c7e2118cfb8e6c990c1cc70a",
@@ -999,15 +992,22 @@
   "a93705f5d91cc280e81d9fb89013570dbc6af41b",
   "75b6dc1b2a37e3c7bd18ddccbff954f1e032ad8c",
   "ee21a526c2100142a831092527cc4a8abd8d7634",
-  "1013b8198eff767956f876e0422d209254c5c389"
+  "1013b8198eff767956f876e0422d209254c5c389",
+  "b69c0d6ad127602ff139f735a87859de43210e17",
+  "15ef44a2d7d4a62e56d43f885178fa292d3391ba",
+  "0cd33a85baee03239c3e0450aee3305608f213fe",
+  "98cd847e5e7b66a353c5922634761cf72fa924d7",
+  "d12343fa90036dcd580cfaa12f2e19dac59110f3",
+  "d044962ae5bbac7f4e3a2ec22b6b00fee8164b77",
+  "c9e5f238e46195463584dd69ac9bf76cc4cbf134"
  ],
  "last_ids": {
-  "arifisira": 3653,
-  "effoyjobs": 14851,
-  "elelanafjobs": 19048,
-  "freelance_ethio": 108061,
+  "arifisira": 3659,
+  "effoyjobs": 14854,
+  "elelanafjobs": 19050,
+  "freelance_ethio": 108064,
   "gadaanetwork": 23810,
   "harmeejobs": 11381,
-  "hawassajobs": 14061
+  "hawassajobs": 14066
  }
 }
