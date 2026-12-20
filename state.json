@@ -1,8 +1,5 @@
 {
  "hashes": [
-  "3625ce2ba2b4b7abea120735a15f43815ca88b51",
-  "765411829391684ff2ed8db2631a0cf686120ca6",
-  "3b6ecd0d9986e31cc736d89a21cb87c009e3fa6e",
   "95cc9aedd1caa61a735636a81b12c3b45eac5b71",
   "695ea21d35575d67f66c0e83f37a8d34c0a41bc0",
   "52e525670ff58fa5fa27fefcf78293e3ed9576bf",
@@ -999,12 +996,15 @@
   "6d9c9e920c921d611486607807af78028d703c83",
   "2f1c4651cda177457c7fb5e90212e48c90f644d8",
   "81465d8c8852c223a86ee7717890ebfdcb16bf86",
-  "1d5266b49be4e83a9a1f73375f8008c8656a0180"
+  "1d5266b49be4e83a9a1f73375f8008c8656a0180",
+  "779df71abbdfc63ea871dcb9941629965c1e5015",
+  "fd9b12ad775af3aa05e06cf0e003d167b51e5a08",
+  "72da47db265731bdd42eae3b3198c59e5ff5682c"
  ],
  "last_ids": {
-  "arifisira": 3876,
+  "arifisira": 3880,
   "effoyjobs": 15116,
-  "elelanafjobs": 19124,
+  "elelanafjobs": 19126,
   "freelance_ethio": 109557,
   "gadaanetwork": 24042,
   "harmeejobs": 11445,
