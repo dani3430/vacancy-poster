@@ -1,15 +1,5 @@
 {
  "hashes": [
-  "15cea4f1cf9d1043da698d32b7a19e0d9a8f601f",
-  "e1f9a119675557f765779e5d28ea900d46bfc8c0",
-  "80ffb771f5c598a9d98c064356640ff5cf5bf22a",
-  "95e2c10cbcf23816787797c30c9e5d9723812959",
-  "fecf6910a07b6fbc7e8bd649fdfbc1811679d3fe",
-  "e3f590e7c525ec7aa03cac5a9be538c2aaeee8ef",
-  "5de003dd628d5b93e8a17dc06d43b1ff0726330b",
-  "21d9c0793b24495a9a3fed5a990600a9ad025004",
-  "05fe49f0ffc7feaaf1541b0dcc4beeb750ff15e7",
-  "ba838c07cc94a6f29affff7366eed4f43e3d6b4e",
   "5000f8e2ca81ab0368d00b43b0a189b54ccef814",
   "4e9075927f085806c1d3543ee3a6ca7601e31523",
   "6350b09817a9668c5eb991edd3b6ec7ba07aa065",
@@ -999,14 +989,24 @@
   "f7d89b20475ed339412fc8b7c82c4224bafa1efc",
   "6c93639b7b05a7dd7d38c854a63ad65e3c714b82",
   "e04f33a3e6dfded854973968feb5ec83ee200cb6",
-  "2a3d57b939a032cf4dbaa6d04c2efc4edb1c521b"
+  "2a3d57b939a032cf4dbaa6d04c2efc4edb1c521b",
+  "735f802762ed40b190244752a338e4bd575938fa",
+  "d369695152ad5f2ca47e1c894bf248d6f735d18a",
+  "b5090684b4bdf3dea0dd10f2406f30302d1cdf9b",
+  "8856b7c2e68c3923a8de24fe2770de5218462db3",
+  "8994999e01cb3d5563328eaa3624f66e7fc42450",
+  "ecc8dccfdfc5ed23d6f91e9f1d265434594a4ed7",
+  "93b4c16f744ab733ba789e06b0f2b12ac62dd489",
+  "b5d32e60f2381d6466dcff2c45b3cd37dac24a02",
+  "b672a2d20a4a5063560e1ef125e302ed30df7c6b",
+  "40a08732c657ec39e984de2e00082236cb81ae80"
  ],
  "last_ids": {
   "arifisira": 3924,
-  "effoyjobs": 15165,
-  "elelanafjobs": 19142,
-  "freelance_ethio": 109870,
-  "gadaanetwork": 24092,
+  "effoyjobs": 15172,
+  "elelanafjobs": 19144,
+  "freelance_ethio": 109958,
+  "gadaanetwork": 24095,
   "harmeejobs": 11454,
   "hawassajobs": 14346
  }
