@@ -1,8 +1,5 @@
 {
  "hashes": [
-  "f14e04d38f73ac9fd48d3ced31489aa4f27add04",
-  "92627bc5bb8746f2c1e5a0a6ff130c7810f6c304",
-  "32eed5d3e507d64f0696b36d1eca4ef7760ef8dd",
   "49f79a3d4e772550ead4d2baf079beb2bbbe9c12",
   "f2911f99753d6a2073c8491d707bc14f1d0ca3af",
   "a7c47e1e4783604ed28cf30b86f4ecdc82163455",
@@ -999,14 +996,17 @@
   "14e8c9dd70a6ec901bd99a02cfe0959533718dc9",
   "419add7b28cc9f0280e888b6f9e6ece06fb68554",
   "6fcb78d8a3b97da98fad75356e4451355de25502",
-  "f799299000f858e13b037a6e076ae20d9aec7217"
+  "f799299000f858e13b037a6e076ae20d9aec7217",
+  "d5fbd3610ad2009a37913daa7a0fe561bedeb539",
+  "51966894c8bbd95f963d43758ce7480db2658614",
+  "8cda02d89f00f0bf31f43c8032c53eb53a21a712"
  ],
  "last_ids": {
-  "arifisira": 3924,
+  "arifisira": 3946,
   "effoyjobs": 15176,
   "elelanafjobs": 19144,
-  "freelance_ethio": 109958,
-  "gadaanetwork": 24095,
+  "freelance_ethio": 109960,
+  "gadaanetwork": 24096,
   "harmeejobs": 11454,
   "hawassajobs": 14355
  }
